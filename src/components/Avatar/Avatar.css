@@ -1,0 +1,45 @@
+/* Avatar — circular, soft pastel, optional ring */
+.soft-avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  overflow: hidden;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.soft-avatar__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.soft-avatar__initials {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  color: #FFFFFF;
+  user-select: none;
+}
+
+/* ── Ring variant: soft outer ring ── */
+.soft-avatar--ring::after {
+  content: "";
+  position: absolute;
+  inset: -3px;
+  border-radius: 50%;
+  border: 2.5px solid rgba(168, 213, 196, 0.5);
+  pointer-events: none;
+}
+
+/* ── Solid variant: deeper shadow ── */
+.soft-avatar--solid {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* ── Size fine-tuning ── */
+.soft-avatar--xs { font-size: 11px; }
+.soft-avatar--s  { font-size: 13px; }
+.soft-avatar--m  { font-size: 16px; }
+.soft-avatar--l  { font-size: 20px; }
+.soft-avatar--xl { font-size: 28px; }

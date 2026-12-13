@@ -1,0 +1,43 @@
+/* TabPill — pill-shaped tab with soft active state */
+.soft-tab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 20px;
+  border: none;
+  border-radius: 9999px;
+  background: transparent;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 500;
+  color: #8BA898;
+  cursor: pointer;
+  transition: all var(--duration-fast) var(--ease-standard);
+  white-space: nowrap;
+}
+
+.soft-tab:hover {
+  background: rgba(168, 213, 196, 0.12);
+  color: #5A7A6A;
+}
+
+.soft-tab--active {
+  background: #A8D5C4;
+  color: #2D5A4A;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(168, 213, 196, 0.3);
+}
+
+.soft-tab:focus-visible {
+  outline: 2px solid #A8D5C4;
+  outline-offset: 2px;
+}
+
+/* ── Group ── */
+.soft-tab-group {
+  display: inline-flex;
+  gap: 6px;
+  padding: 4px;
+  background: #F0F5F2;
+  border-radius: 9999px;
+}

@@ -1,0 +1,102 @@
+/* SoftButton — soft pastel minimalism, large radii, gentle shadows */
+.soft-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: calc(var(--spacing) * 2);
+  border: none;
+  font-family: var(--font-sans);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--leading-normal);
+  cursor: pointer;
+  transition: all var(--duration-fast) var(--ease-standard);
+  letter-spacing: 0.01em;
+}
+
+/* ── Shape ── */
+.soft-btn--pill { border-radius: var(--radius-full); }
+.soft-btn--round { border-radius: 50%; }
+.soft-btn--soft  { border-radius: 20px; }
+
+/* ── Size ── */
+.soft-btn--l { padding: 14px 32px; font-size: 16px; }
+.soft-btn--m { padding: 10px 24px; font-size: 14px; }
+.soft-btn--s { padding: 6px 16px; font-size: 13px; }
+
+.soft-btn--round.soft-btn--l { width: 56px; height: 56px; padding: 0; }
+.soft-btn--round.soft-btn--m { width: 44px; height: 44px; padding: 0; }
+.soft-btn--round.soft-btn--s { width: 36px; height: 36px; padding: 0; }
+
+/* ── Variant: Primary — sage green ── */
+.soft-btn--primary {
+  background: #A8D5C4;
+  color: #2D5A4A;
+  box-shadow: 0 2px 8px rgba(168, 213, 196, 0.35);
+}
+.soft-btn--primary:hover:not(:disabled) {
+  background: #96C9B6;
+  box-shadow: 0 4px 12px rgba(168, 213, 196, 0.45);
+}
+.soft-btn--primary:active:not(:disabled) {
+  background: #86BDA8;
+  transform: scale(0.97);
+}
+
+/* ── Variant: Secondary — cream / peach ── */
+.soft-btn--secondary {
+  background: #FFF5EE;
+  color: #8B6F5E;
+  box-shadow: 0 2px 8px rgba(255, 245, 238, 0.5);
+}
+.soft-btn--secondary:hover:not(:disabled) {
+  background: #FDE8DA;
+  box-shadow: 0 4px 12px rgba(253, 232, 218, 0.5);
+}
+.soft-btn--secondary:active:not(:disabled) {
+  background: #FADCC8;
+  transform: scale(0.97);
+}
+
+/* ── Variant: Ghost — transparent, soft text ── */
+.soft-btn--ghost {
+  background: transparent;
+  color: #7A9E8E;
+}
+.soft-btn--ghost:hover:not(:disabled) {
+  background: rgba(168, 213, 196, 0.12);
+}
+.soft-btn--ghost:active:not(:disabled) {
+  background: rgba(168, 213, 196, 0.2);
+}
+
+/* ── Variant: Accent — dusty pink / coral ── */
+.soft-btn--accent {
+  background: #F0C4B8;
+  color: #7A4A3E;
+  box-shadow: 0 2px 8px rgba(240, 196, 184, 0.4);
+}
+.soft-btn--accent:hover:not(:disabled) {
+  background: #E8B4A6;
+  box-shadow: 0 4px 12px rgba(240, 196, 184, 0.5);
+}
+.soft-btn--accent:active:not(:disabled) {
+  background: #E0A696;
+  transform: scale(0.97);
+}
+
+/* ── Icon spacing ── */
+.soft-btn--hasicon { gap: calc(var(--spacing) * 2); }
+
+/* ── Focus ── */
+.soft-btn:focus-visible {
+  outline: 2px solid #A8D5C4;
+  outline-offset: 3px;
+}
+
+/* ── Disabled ── */
+.soft-btn:disabled,
+.soft-btn[aria-disabled="true"] {
+  opacity: 0.4;
+  cursor: not-allowed;
+  transform: none;
+}

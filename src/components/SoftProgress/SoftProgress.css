@@ -1,0 +1,45 @@
+/* SoftProgress — rounded track, soft fill colors */
+.soft-progress {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-family: var(--font-sans);
+}
+
+.soft-progress__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.soft-progress__label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #5A7A6A;
+}
+
+.soft-progress__value {
+  font-size: 13px;
+  font-weight: 600;
+  color: #3D5A4A;
+}
+
+.soft-progress__track {
+  width: 100%;
+  height: 10px;
+  background: #EDF3EF;
+  border-radius: 9999px;
+  overflow: hidden;
+}
+
+.soft-progress__fill {
+  height: 100%;
+  border-radius: 9999px;
+  transition: width 0.4s cubic-bezier(0.2, 0, 0, 1);
+}
+
+/* ── Tones ── */
+.soft-progress--sage   .soft-progress__fill { background: #A8D5C4; }
+.soft-progress--peach  .soft-progress__fill { background: #F0C4B8; }
+.soft-progress--blue   .soft-progress__fill { background: #B8D0E8; }
+.soft-progress--coral  .soft-progress__fill { background: #E8967A; }

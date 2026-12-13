@@ -1,0 +1,119 @@
+/* BookingConfirmation page — two-column layout + responsive */
+
+.bc-page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.bc-title-row {
+  padding: 24px 0 16px;
+}
+
+/* ── Two-column: form left, summary right ── */
+.bc-layout {
+  display: grid;
+  grid-template-columns: 1fr 380px;
+  gap: 48px;
+  align-items: start;
+}
+
+.bc-form {
+  min-width: 0;
+}
+
+.bc-step {
+  padding: 24px 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.bc-step__options {
+  margin: 16px 0;
+}
+
+/* ── Payment form fields ── */
+.bc-form__fields {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.bc-form__row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+/* ── Review section ── */
+.bc-review {
+  margin: 16px 0;
+}
+
+.bc-review__row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+}
+
+.bc-confirm-btn {
+  margin-top: 24px;
+}
+
+/* ── Summary card ── */
+.bc-summary {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  position: sticky;
+  top: 24px;
+  align-self: start;
+}
+
+.bc-summary__row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+}
+
+.bc-summary__row--bordered {
+  border-top: 1px solid var(--color-border);
+  margin-top: 8px;
+  padding-top: 16px;
+}
+
+.bc-summary__cancellation {
+  margin: 12px 0;
+}
+
+.bc-summary__price-line {
+  display: flex;
+  justify-content: space-between;
+  padding: 4px 0;
+}
+
+.bc-notice {
+  padding: 16px 0;
+}
+
+/* ── Responsive ── */
+@media (max-width: 900px) {
+  .bc-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .bc-summary {
+    position: static;
+  }
+}
+
+@media (max-width: 600px) {
+  .bc-page {
+    padding: 0 16px;
+  }
+
+  .bc-form__row {
+    grid-template-columns: 1fr;
+  }
+}

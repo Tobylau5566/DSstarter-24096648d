@@ -1,0 +1,51 @@
+/* SoftCard — large-radius, soft-shadow, minimal surface */
+.soft-card {
+  display: flex;
+  flex-direction: column;
+  border-radius: 24px;
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.6;
+  color: #4A6B5E;
+  transition: box-shadow var(--duration-fast) var(--ease-standard);
+}
+
+/* ── Default: cream surface, no border ── */
+.soft-card--default {
+  background: #FAFBF9;
+  padding: 24px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+}
+
+/* ── Elevated: white, slightly deeper shadow ── */
+.soft-card--elevated {
+  background: #FFFFFF;
+  padding: 24px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+}
+.soft-card--elevated:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* ── Outlined: no shadow, subtle border ── */
+.soft-card--outlined {
+  background: #FFFFFF;
+  padding: 24px;
+  border: 1.5px solid #E8EFEA;
+  box-shadow: none;
+}
+
+/* ── Glass: translucent, blurred ── */
+.soft-card--glass {
+  background: rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  padding: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+}
+
+.soft-card:focus-visible {
+  outline: 2px solid #A8D5C4;
+  outline-offset: 3px;
+}

@@ -1,0 +1,80 @@
+/* BottomNav — circular icon buttons, soft active indicator */
+.soft-bottomnav {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 8px 16px 12px;
+  background: #FFFFFF;
+  border-radius: 24px 24px 0 0;
+  box-shadow: 0 -2px 16px rgba(0, 0, 0, 0.04);
+  font-family: var(--font-sans);
+  position: relative;
+}
+
+.soft-bottomnav__item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 12px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  position: relative;
+  transition: all var(--duration-fast) var(--ease-standard);
+}
+
+.soft-bottomnav__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  transition: background var(--duration-fast) var(--ease-standard);
+  color: #8BA898;
+}
+
+.soft-bottomnav__item:hover .soft-bottomnav__icon {
+  background: rgba(168, 213, 196, 0.12);
+}
+
+.soft-bottomnav__item--active .soft-bottomnav__icon {
+  background: #A8D5C4;
+  color: #2D5A4A;
+}
+
+.soft-bottomnav__label {
+  font-size: 11px;
+  font-weight: 500;
+  color: #8BA898;
+  transition: color var(--duration-fast) var(--ease-standard);
+}
+
+.soft-bottomnav__item--active .soft-bottomnav__label {
+  color: #2D5A4A;
+  font-weight: 600;
+}
+
+.soft-bottomnav__item:focus-visible .soft-bottomnav__icon {
+  outline: 2px solid #A8D5C4;
+  outline-offset: 2px;
+}
+
+/* ── Badge ── */
+.soft-bottomnav__badge {
+  position: absolute;
+  top: 0;
+  right: 4px;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  border-radius: 9999px;
+  background: #E8967A;
+  color: #FFFFFF;
+  font-size: 10px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

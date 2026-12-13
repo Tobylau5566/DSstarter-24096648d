@@ -1,0 +1,259 @@
+{
+  "schemaVersion": 1,
+  "components": {
+    "Button": {
+      "reviewVersion": 2,
+      "reviewer": "Wong Yan Yuk",
+      "source": {
+        "kind": "spec",
+        "ref": "components.baseline.json#Button"
+      },
+      "scope": [
+        {
+          "props": {},
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: Primary, Secondary, Outline, Tertiary, HasIcon, Matrix; appearance:true, pointer:true, keyboard:true, api:false; retry",
+      "reviewedAt": "2026-12-07T20:20:01.073Z",
+      "note": "retry",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        },
+        {
+          "id": "pointer",
+          "passed": true
+        },
+        {
+          "id": "keyboard",
+          "passed": true
+        },
+        {
+          "id": "api",
+          "passed": false
+        }
+      ],
+      "examples": [
+        {
+          "story": "Primary",
+          "file": "src\\components\\Button\\Button.stories.tsx",
+          "props": {}
+        },
+        {
+          "story": "Secondary",
+          "file": "src\\components\\Button\\Button.stories.tsx",
+          "props": {}
+        },
+        {
+          "story": "Outline",
+          "file": "src\\components\\Button\\Button.stories.tsx",
+          "props": {}
+        },
+        {
+          "story": "Tertiary",
+          "file": "src\\components\\Button\\Button.stories.tsx",
+          "props": {}
+        },
+        {
+          "story": "HasIcon",
+          "file": "src\\components\\Button\\Button.stories.tsx",
+          "props": {}
+        },
+        {
+          "story": "Matrix",
+          "file": "src\\components\\Button\\Button.stories.tsx",
+          "props": {}
+        }
+      ],
+      "behavior": {
+        "decision": "rejected",
+        "codeHash": "f4adbcecdd0616b2012ca44e42f199060984dcbd8287308dfec7edb294c1fd5b",
+        "cssHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+      },
+      "visual": {
+        "decision": "rejected",
+        "tokensHash": "12e0a34d046a3bc43b1320a97ba015eeca4814f6bc54e17749d3714b5e28a486"
+      }
+    }
+  },
+  "history": [
+    {
+      "component": "Button",
+      "record": {
+        "reviewVersion": 2,
+        "reviewer": "Wong Yan Yuk",
+        "source": {
+          "kind": "spec",
+          "ref": "components.baseline.json#Button"
+        },
+        "scope": [
+          {
+            "props": {},
+            "states": [
+              "default",
+              "hover",
+              "active",
+              "focus"
+            ]
+          }
+        ],
+        "evidenceId": "Storybook: Primary, Secondary, Outline, Tertiary, HasIcon, Matrix; appearance:true, pointer:true, keyboard:true, api:false; yes",
+        "reviewedAt": "2026-12-07T20:11:29.160Z",
+        "note": "yes",
+        "checklist": [
+          {
+            "id": "appearance",
+            "passed": true
+          },
+          {
+            "id": "pointer",
+            "passed": true
+          },
+          {
+            "id": "keyboard",
+            "passed": true
+          },
+          {
+            "id": "api",
+            "passed": false
+          }
+        ],
+        "examples": [
+          {
+            "story": "Primary",
+            "file": "src\\components\\Button\\Button.stories.tsx",
+            "props": {}
+          },
+          {
+            "story": "Secondary",
+            "file": "src\\components\\Button\\Button.stories.tsx",
+            "props": {}
+          },
+          {
+            "story": "Outline",
+            "file": "src\\components\\Button\\Button.stories.tsx",
+            "props": {}
+          },
+          {
+            "story": "Tertiary",
+            "file": "src\\components\\Button\\Button.stories.tsx",
+            "props": {}
+          },
+          {
+            "story": "HasIcon",
+            "file": "src\\components\\Button\\Button.stories.tsx",
+            "props": {}
+          },
+          {
+            "story": "Matrix",
+            "file": "src\\components\\Button\\Button.stories.tsx",
+            "props": {}
+          }
+        ],
+        "behavior": {
+          "decision": "rejected",
+          "codeHash": "f4adbcecdd0616b2012ca44e42f199060984dcbd8287308dfec7edb294c1fd5b",
+          "cssHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+        },
+        "visual": {
+          "decision": "rejected",
+          "tokensHash": "12e0a34d046a3bc43b1320a97ba015eeca4814f6bc54e17749d3714b5e28a486"
+        }
+      }
+    },
+    {
+      "component": "Button",
+      "record": {
+        "reviewVersion": 2,
+        "reviewer": "Wong Yan Yuk",
+        "source": {
+          "kind": "spec",
+          "ref": "components.baseline.json#Button"
+        },
+        "scope": [
+          {
+            "props": {},
+            "states": [
+              "default",
+              "hover",
+              "active",
+              "focus"
+            ]
+          }
+        ],
+        "evidenceId": "Storybook: Primary, Secondary, Outline, Tertiary, HasIcon, Matrix; appearance:true, pointer:true, keyboard:true, api:false; retry",
+        "reviewedAt": "2026-12-07T20:14:38.626Z",
+        "note": "retry",
+        "checklist": [
+          {
+            "id": "appearance",
+            "passed": true
+          },
+          {
+            "id": "pointer",
+            "passed": true
+          },
+          {
+            "id": "keyboard",
+            "passed": true
+          },
+          {
+            "id": "api",
+            "passed": false
+          }
+        ],
+        "examples": [
+          {
+            "story": "Primary",
+            "file": "src\\components\\Button\\Button.stories.tsx",
+            "props": {}
+          },
+          {
+            "story": "Secondary",
+            "file": "src\\components\\Button\\Button.stories.tsx",
+            "props": {}
+          },
+          {
+            "story": "Outline",
+            "file": "src\\components\\Button\\Button.stories.tsx",
+            "props": {}
+          },
+          {
+            "story": "Tertiary",
+            "file": "src\\components\\Button\\Button.stories.tsx",
+            "props": {}
+          },
+          {
+            "story": "HasIcon",
+            "file": "src\\components\\Button\\Button.stories.tsx",
+            "props": {}
+          },
+          {
+            "story": "Matrix",
+            "file": "src\\components\\Button\\Button.stories.tsx",
+            "props": {}
+          }
+        ],
+        "behavior": {
+          "decision": "rejected",
+          "codeHash": "f4adbcecdd0616b2012ca44e42f199060984dcbd8287308dfec7edb294c1fd5b",
+          "cssHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+        },
+        "visual": {
+          "decision": "rejected",
+          "tokensHash": "12e0a34d046a3bc43b1320a97ba015eeca4814f6bc54e17749d3714b5e28a486"
+        }
+      }
+    }
+  ]
+}

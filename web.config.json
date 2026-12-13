@@ -1,0 +1,12 @@
+{
+  "schema_version": 2,
+  "title": "Airbnb",
+  "locale": "en",
+  "pages": [
+    { "name": "Home", "path": "/", "entry": "my-website/pages/HomePage.tsx", "title": "Home" },
+    { "name": "ListingDetail", "path": "/listing", "entry": "my-website/pages/ListingDetailPage.tsx", "title": "Listing Detail" },
+    { "name": "BookingConfirmation", "path": "/booking", "entry": "my-website/pages/BookingConfirmationPage.tsx", "title": "Booking Confirmation" },
+    { "name": "Toby", "path": "/toby", "entry": "my-website/pages/TobyPage.tsx", "title": "Toby's Storybook" }
+  ],
+  "routes": ["/", "/listing", "/booking", "/toby"]
+}

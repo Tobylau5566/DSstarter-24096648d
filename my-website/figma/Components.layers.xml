@@ -1,0 +1,399 @@
+<canvas id="208:2874" name="🧩 Components" x="0" y="0" width="0" height="0">
+  <section id="229:2428" name="Accordion" x="-116765" y="-73006" width="974" height="1523">
+    <rounded-rectangle id="229:2477" name="Rectangle 1" x="0" y="0" width="974" height="226" />
+    <frame id="232:2155" name="Accordion" x="161" y="804" width="628" height="612">
+      <instance id="238:2135" name="Accordion" x="0" y="0" width="628" height="242" />
+      <instance id="238:2100" name="Accordian" x="0" y="266" width="628" height="50" />
+      <instance id="238:2107" name="Accordian" x="0" y="340" width="628" height="50" />
+      <instance id="238:2114" name="Accordian" x="0" y="414" width="628" height="50" />
+      <instance id="238:2121" name="Accordian" x="0" y="488" width="628" height="50" />
+      <instance id="238:2128" name="Accordian" x="0" y="562" width="628" height="50" />
+    </frame>
+    <text id="229:2473" name="Accordion" x="56" y="56" width="177" height="48" />
+    <text id="229:2478" name="Closed" x="60" y="338" width="53" height="19" />
+    <text id="232:1521" name="Open" x="60" y="477" width="41" height="19" />
+    <text id="232:1520" name="An accordion is a UI element that presents information in a compact and organized manner by allowing the user to show or hide content within a single container with labeled headers." x="56" y="120" width="757" height="50" />
+    <instance id="238:2711" name="Accordion" x="161" y="441" width="628" height="242" />
+    <instance id="238:2712" name="Accordion" x="161" y="326" width="628" height="50" />
+    <rounded-rectangle id="238:2726" name="Rectangle 21" x="141" y="289" width="678" height="446" />
+  </section>
+  <section id="232:1522" name="Buttons" x="-115491" y="-73006" width="3927" height="1770">
+    <rounded-rectangle id="232:1523" name="Rectangle 1" x="0" y="0" width="3927" height="201" />
+    <text id="232:1547" name="Buttons" x="56" y="56" width="135" height="48" />
+    <text id="232:1550" name="A button is a UI element that allows the user to initiate an action or command when clicked." x="56" y="120" width="771" height="25" />
+    <text id="238:2799" name="Default" x="271" y="286" width="55" height="19" />
+    <text id="238:3057" name="Primary Buttons" x="238" y="331" width="94" height="14" />
+    <text id="238:3058" name="Secondary Buttons" x="238" y="633" width="111" height="14" />
+    <text id="238:3060" name="Tertiary Buttons" x="238" y="1040" width="94" height="14" />
+    <text id="238:3062" name="Links" x="238" y="1443" width="31" height="14" />
+    <text id="238:2800" name="Hover" x="871" y="286" width="45" height="19" />
+    <text id="238:2801" name="Pressed" x="1474" y="286" width="61" height="19" />
+    <text id="238:2802" name="Focus" x="2038" y="286" width="46" height="19" />
+    <text id="238:2803" name="Loading" x="2647" y="286" width="60" height="19" />
+    <text id="238:2804" name="Disabled" x="3248" y="286" width="66" height="19" />
+    <text id="238:2805" name="Full-width" x="140" y="397" width="76" height="19" />
+    <text id="238:2806" name="Small" x="140" y="490" width="42" height="19" />
+    <instance id="238:2807" name="Primary Buttons" x="871" y="383" width="520" height="47" />
+    <instance id="238:2808" name="Primary Buttons" x="871" y="474" width="91" height="48" />
+    <instance id="238:2809" name="Primary Buttons" x="3247" y="474" width="91" height="48" />
+    <instance id="238:2810" name="Primary Buttons" x="1471" y="383" width="488" height="47" />
+    <instance id="238:2811" name="Primary Buttons" x="1471" y="474" width="91" height="48" />
+    <instance id="238:2812" name="Primary Buttons" x="271" y="383" width="520" height="47" />
+    <instance id="238:2813" name="Primary Buttons" x="271" y="474" width="91" height="48" />
+    <instance id="238:2814" name="Primary Buttons" x="2647" y="383" width="520" height="47" />
+    <instance id="238:2815" name="Primary Buttons" x="2647" y="474" width="84" height="48" />
+    <instance id="238:2816" name="Primary Buttons" x="2039" y="379" width="528" height="55" />
+    <instance id="238:2817" name="Primary Buttons" x="2040" y="470" width="99" height="56" />
+    <instance id="238:2818" name="Primary Buttons" x="3247" y="383" width="520" height="47" />
+    <instance id="238:2819" name="Secondary Buttons" x="272" y="679" width="520" height="47" />
+    <instance id="238:2820" name="Secondary Buttons" x="872" y="679" width="520" height="47" />
+    <instance id="238:2821" name="Secondary Buttons" x="1472" y="679" width="488" height="47" />
+    <instance id="238:2822" name="Secondary Buttons" x="3248" y="679" width="488" height="47" />
+    <instance id="238:2823" name="Secondary Buttons" x="2648" y="679" width="520" height="47" />
+    <instance id="238:2824" name="Secondary Buttons" x="272" y="770" width="520" height="47" />
+    <instance id="238:2825" name="Secondary Buttons" x="872" y="770" width="520" height="47" />
+    <instance id="238:2826" name="Secondary Buttons" x="1472" y="770" width="488" height="47" />
+    <instance id="238:2827" name="Secondary Buttons" x="3248" y="770" width="488" height="47" />
+    <instance id="238:2828" name="Secondary Buttons" x="271" y="861" width="91" height="48" />
+    <instance id="238:2829" name="Secondary Buttons" x="872" y="861" width="91" height="48" />
+    <instance id="238:2830" name="Secondary Buttons" x="1472" y="861" width="91" height="48" />
+    <instance id="238:2831" name="Secondary Buttons" x="3248" y="861" width="91" height="48" />
+    <instance id="238:2832" name="Secondary Buttons" x="2648" y="861" width="84" height="48" />
+    <instance id="238:2833" name="Secondary Buttons" x="2040" y="675" width="528" height="55" />
+    <instance id="238:2834" name="Secondary Buttons" x="2040" y="766" width="528" height="55" />
+    <instance id="238:2835" name="Secondary Buttons" x="2648" y="766" width="520" height="47" />
+    <instance id="238:2836" name="Secondary Buttons" x="2040" y="861" width="99" height="56" />
+    <instance id="238:2837" name="Tertiary Buttons" x="3267" y="1085" width="520" height="47" />
+    <instance id="238:2838" name="Tertiary Buttons" x="2629" y="1085" width="520" height="47" />
+    <instance id="238:2839" name="Tertiary Buttons" x="2629" y="1267" width="84" height="47" />
+    <instance id="238:2840" name="Tertiary Buttons" x="260" y="1085" width="520" height="47" />
+    <instance id="238:2841" name="Tertiary Buttons" x="260" y="1267" width="91" height="48" />
+    <instance id="238:2842" name="Tertiary Buttons" x="860" y="1085" width="520" height="47" />
+    <instance id="238:2843" name="Tertiary Buttons" x="860" y="1267" width="91" height="48" />
+    <instance id="238:2844" name="Tertiary Buttons" x="1460" y="1085" width="489" height="47" />
+    <instance id="238:2845" name="Tertiary Buttons" x="1460" y="1267" width="91" height="48" />
+    <instance id="238:2846" name="Tertiary Buttons" x="2029" y="1267" width="91" height="48" />
+    <instance id="238:2847" name="Tertiary Buttons" x="260" y="1176" width="520" height="47" />
+    <instance id="238:2848" name="Tertiary Buttons" x="860" y="1176" width="520" height="47" />
+    <instance id="238:2849" name="Tertiary Buttons" x="1460" y="1176" width="489" height="47" />
+    <instance id="238:2850" name="Tertiary Buttons" x="2029" y="1085" width="520" height="47" />
+    <instance id="238:2851" name="Tertiary Buttons" x="2029" y="1176" width="520" height="47" />
+    <instance id="238:2852" name="Tertiary Buttons" x="2629" y="1176" width="520" height="47" />
+    <instance id="238:2853" name="Tertiary Buttons" x="3267" y="1176" width="488" height="47" />
+    <instance id="238:2854" name="Tertiary Buttons" x="3267" y="1267" width="91" height="48" />
+    <instance id="238:2855" name="Links" x="260" y="1576" width="33" height="14" />
+    <instance id="238:2856" name="Links" x="400" y="1574" width="37" height="18" />
+    <instance id="238:2857" name="Links" x="260" y="1531" width="97" height="17" />
+    <instance id="238:2858" name="Links" x="400" y="1529" width="101" height="21" />
+    <instance id="238:2859" name="Links" x="260" y="1486" width="83" height="17" />
+    <instance id="238:2860" name="Links" x="400" y="1484" width="90" height="21" />
+    <instance id="238:2861" name="Links" x="260" y="1618" width="100" height="14" />
+    <instance id="238:2862" name="Links" x="400" y="1616" width="104" height="18" />
+    <rounded-rectangle id="238:2798" name="Rectangle 21" x="238" y="353" width="3562" height="206" />
+    <rounded-rectangle id="238:3059" name="Rectangle 22" x="238" y="655" width="3562" height="278" />
+    <rounded-rectangle id="238:3061" name="Rectangle 23" x="238" y="1062" width="3562" height="278" />
+    <rounded-rectangle id="238:3063" name="Rectangle 24" x="238" y="1465" width="300" height="191" />
+  </section>
+  <section id="232:1780" name="Cards" x="-111264" y="-73006" width="2722" height="1009">
+    <rounded-rectangle id="232:1781" name="Rectangle 1" x="0" y="0" width="2722" height="201" />
+    <text id="232:1782" name="Cards" x="56" y="56" width="103" height="48" />
+    <text id="232:1791" name="A card displays information and actions on a single topic in a compact and visually appealing format" x="56" y="120" width="771" height="25" />
+    <instance id="238:2546" name="Card" x="1294" y="318" width="319" height="268" />
+    <instance id="238:2547" name="Card" x="1693" y="318" width="373" height="532" />
+    <instance id="238:2548" name="Card" x="2146" y="318" width="477" height="509" />
+    <instance id="238:2549" name="Card" x="483" y="318" width="324" height="429" />
+    <instance id="238:2550" name="Card" x="100" y="318" width="303" height="387" />
+    <instance id="238:2551" name="Card" x="887" y="318" width="327" height="289" />
+  </section>
+  <section id="235:2642" name="Callouts" x="-108242" y="-73006" width="1240" height="601">
+    <rounded-rectangle id="235:2643" name="Rectangle 1" x="0" y="0" width="1240" height="226" />
+    <text id="235:2644" name="Callouts" x="56" y="56" width="142" height="48" />
+    <text id="235:2645" name="A callout highlights or emphasizes specific information, such as a warning, message, or important feature, in a noticeable and attention-grabbing manner, often using a box or bubble with an arrow pointing to the relevant content." x="56" y="120" width="921.421875" height="50" />
+    <instance id="238:3067" name="Callout Icons" x="895" y="315" width="32" height="32" />
+    <instance id="238:3068" name="Callout Icons" x="951" y="315" width="32" height="32" />
+    <instance id="238:3069" name="Callout Icons" x="1007" y="315" width="32" height="32" />
+    <instance id="238:3070" name="Callouts" x="466" y="292" width="349" height="86" />
+    <instance id="238:3071" name="Callouts" x="65" y="293" width="361" height="165" />
+    <text id="238:3122" name="Callout Icons" x="875" y="273" width="76" height="14" />
+    <rounded-rectangle id="238:3123" name="Rectangle 25" x="875" y="295" width="181" height="70" />
+  </section>
+  <section id="232:2608" name="Checkboxes" x="-106702" y="-73006" width="1231" height="1165">
+    <rounded-rectangle id="232:2609" name="Rectangle 1" x="0" y="0" width="1231" height="226" />
+    <text id="232:2610" name="Checkboxes" x="56" y="56" width="215" height="48" />
+    <text id="232:2611" name="A checkbox allows the user to select or deselect one or multiple options from a set of choices by clicking a small box." x="56" y="120" width="771" height="50" />
+    <instance id="238:3125" name="Checkboxes with labels" x="210" y="335" width="356" height="59" />
+    <instance id="238:3126" name="Checkboxes with labels" x="210" y="434" width="356" height="59" />
+    <instance id="238:3127" name="Checkboxes with labels" x="210" y="533" width="356" height="59" />
+    <instance id="238:3128" name="Checkboxes with labels" x="210" y="632" width="356" height="59" />
+    <instance id="238:3129" name="Checkboxes with labels" x="210" y="731" width="364" height="59" />
+    <instance id="238:3130" name="Checkboxes with labels" x="210" y="830" width="364" height="59" />
+    <instance id="238:3131" name="Checkboxes with labels" x="859" y="333" width="109" height="24" />
+    <instance id="238:3132" name="Checkboxes with labels" x="859" y="381" width="109" height="24" />
+    <instance id="238:3133" name="Checkboxes with labels" x="859" y="429" width="109" height="24" />
+    <instance id="238:3134" name="Checkboxes with labels" x="859" y="477" width="109" height="24" />
+    <instance id="238:3135" name="Checkboxes with labels" x="859" y="525" width="117" height="32" />
+    <instance id="238:3136" name="Checkboxes with labels" x="859" y="581" width="117" height="32" />
+    <instance id="238:3137" name="Checkboxes with labels" x="634" y="338" width="133" height="24" />
+    <instance id="238:3138" name="Checkboxes with labels" x="634" y="386" width="133" height="24" />
+    <instance id="238:3139" name="Checkboxes with labels" x="634" y="434" width="133" height="24" />
+    <instance id="238:3140" name="Checkboxes with labels" x="634" y="482" width="133" height="24" />
+    <instance id="238:3141" name="Checkboxes with labels" x="634" y="530" width="141" height="32" />
+    <instance id="238:3142" name="Checkboxes with labels" x="634" y="586" width="141" height="32" />
+    <instance id="238:3143" name="Checkboxes" x="98" y="331" width="24" height="24" />
+    <instance id="238:3144" name="Checkboxes" x="98" y="379" width="24" height="24" />
+    <instance id="238:3145" name="Checkboxes" x="98" y="427" width="24" height="24" />
+    <instance id="238:3146" name="Checkboxes" x="98" y="523" width="32" height="32" />
+    <instance id="238:3147" name="Checkboxes" x="98" y="579" width="32" height="32" />
+    <instance id="238:3148" name="Checkboxes" x="98" y="475" width="24" height="24" />
+    <text id="238:3120" name="Checkboxes" x="74" y="287" width="71" height="14" />
+    <text id="238:3295" name="Checkboxes with Labels" x="190" y="287" width="140" height="14" />
+    <rounded-rectangle id="238:3121" name="Rectangle 24" x="74" y="309" width="73" height="323" />
+    <rounded-rectangle id="238:3296" name="Rectangle 25" x="190" y="309" width="812" height="605" />
+  </section>
+  <section id="234:2569" name="Chips" x="-116745" y="-69058" width="872" height="624">
+    <rounded-rectangle id="234:2570" name="Rectangle 1" x="0" y="0" width="872" height="201" />
+    <text id="234:2571" name="Chips" x="56" y="56" width="101" height="48" />
+    <text id="234:2572" name="A chip represents a small, manageable piece of information or data, such as a tag, keyword, or selected item, and often includes an icon or close button." x="56" y="120" width="771" height="50" />
+    <instance id="238:3297" name="Map Chips" x="56" y="421" width="44" height="29" />
+    <instance id="238:3298" name="Map Chips" x="229" y="421" width="44" height="29" />
+    <instance id="238:3299" name="Map Chips" x="314" y="421" width="44" height="29" />
+    <instance id="238:3300" name="Map Chips" x="399" y="421" width="44" height="29" />
+    <instance id="238:3301" name="Map Chips" x="141" y="420" width="48" height="31" />
+    <instance id="238:3302" name="Map Chips" x="484" y="420" width="68" height="29" />
+    <instance id="238:3303" name="Chips" x="56" y="257" width="59" height="40" />
+    <instance id="238:3304" name="Chips" x="155" y="257" width="59" height="40" />
+    <instance id="238:3305" name="Chips" x="359" y="259" width="53" height="35.93220520019531" />
+    <instance id="238:3306" name="Chips" x="452" y="257" width="59" height="40" />
+    <instance id="238:3307" name="Chips" x="254" y="254" width="65" height="46" />
+    <text id="238:3323" name="Chips" x="36" y="217" width="34" height="14" />
+    <text id="238:3325" name="Map Chips" x="36" y="377" width="62" height="14" />
+    <rounded-rectangle id="238:3324" name="Rectangle 26" x="36" y="239" width="493" height="80" />
+    <rounded-rectangle id="238:3326" name="Rectangle 27" x="36" y="399" width="535" height="80" />
+  </section>
+  <section id="234:2096" name="Navigation" x="-116760" y="-70664" width="1602" height="657">
+    <rounded-rectangle id="234:2097" name="Rectangle 1" x="0" y="0" width="1602" height="201" />
+    <text id="234:2098" name="Navigation" x="56" y="56" width="186" height="48" />
+    <text id="234:2099" name="Navigation that helps users move between different pages or sections of a website or application, often displayed as a menu or bar of links, buttons, or icons." x="56" y="120" width="771" height="50" />
+    <instance id="239:2831" name="Navigation" x="57" y="266" width="1440" height="81" />
+    <instance id="239:2832" name="Navigation" x="56" y="410" width="352" height="48" />
+    <instance id="239:2833" name="Navigation" x="56" y="521" width="743" height="63" />
+  </section>
+  <section id="235:2442" name="Reviews" x="-114858" y="-70664" width="1175" height="605">
+    <rounded-rectangle id="235:2443" name="Rectangle 1" x="0" y="0" width="1175" height="201" />
+    <text id="235:2444" name="Reviews" x="56" y="56" width="144" height="48" />
+    <text id="235:2445" name="A review displays a written or graphical evaluation of a product, service, or experience by a user or critic, often including a rating and comments." x="56" y="120" width="771" height="50" />
+    <instance id="239:2899" name="Reviews" x="505" y="251" width="567" height="102" />
+    <instance id="239:2900" name="Reviews" x="56" y="251" width="309" height="196" />
+  </section>
+  <section id="234:2400" name="Radio Buttons" x="-113383" y="-70664" width="1175" height="787">
+    <rounded-rectangle id="234:2401" name="Rectangle 1" x="0" y="0" width="1175" height="201" />
+    <text id="234:2402" name="Radio Buttons" x="56" y="56" width="242" height="48" />
+    <text id="234:2403" name="A radio button allows the user to select one option from a list of mutually exclusive options by clicking a small circular button." x="56" y="120" width="771" height="50" />
+    <instance id="239:2947" name="Radio Buttons with Labels" x="374" y="291" width="360" height="42" />
+    <instance id="239:2948" name="Radio Buttons with Labels" x="374" y="357" width="360" height="42" />
+    <instance id="239:2949" name="Radio Buttons with Labels" x="374" y="423" width="360" height="42" />
+    <instance id="239:2950" name="Radio Buttons with Labels" x="374" y="489" width="360" height="42" />
+    <instance id="239:2951" name="Radio Buttons with Labels" x="374" y="555" width="368" height="42" />
+    <instance id="239:2952" name="Radio Buttons with Labels" x="374" y="621" width="368" height="42" />
+    <instance id="239:2953" name="Radio Buttons with Labels" x="201" y="291" width="93" height="24" />
+    <instance id="239:2954" name="Radio Buttons with Labels" x="201" y="339" width="93" height="24" />
+    <instance id="239:2955" name="Radio Buttons with Labels" x="201" y="387" width="93" height="24" />
+    <instance id="239:2956" name="Radio Buttons with Labels" x="201" y="435" width="93" height="24" />
+    <instance id="239:2957" name="Radio Buttons with Labels" x="201" y="483" width="101" height="32" />
+    <instance id="239:2958" name="Radio Buttons with Labels" x="201" y="539" width="101" height="32" />
+    <instance id="239:2959" name="Radio Button" x="85" y="291" width="24" height="24" />
+    <instance id="239:2960" name="Radio Button" x="85" y="387" width="24" height="24" />
+    <instance id="239:2961" name="Radio Button" x="81" y="483" width="32" height="32" />
+    <instance id="239:2962" name="Radio Button" x="81" y="539" width="32" height="32" />
+    <instance id="239:2963" name="Radio Button" x="85" y="339" width="24" height="24" />
+    <instance id="239:2964" name="Radio Button" x="85" y="435" width="24" height="24" />
+    <text id="239:3063" name="Radio Buttons" x="57" y="248" width="82" height="14" />
+    <text id="239:3065" name="Radio Buttons with Labels" x="177" y="248" width="151" height="14" />
+    <rounded-rectangle id="239:3064" name="Rectangle 26" x="56" y="270" width="82" height="333" />
+    <rounded-rectangle id="239:3066" name="Rectangle 27" x="177" y="270" width="523" height="422" />
+  </section>
+  <section id="234:3963" name="Tabs" x="-111908" y="-70664" width="1175" height="701">
+    <rounded-rectangle id="234:3964" name="Rectangle 1" x="0" y="0" width="1175" height="201" />
+    <text id="234:3965" name="Tabs" x="56" y="56" width="82" height="48" />
+    <text id="234:3966" name="A toggle allows the user to switch between two mutually exclusive options, such as on/off or true/false, by clicking or tapping a button-like control." x="56" y="120" width="771" height="50" />
+    <instance id="239:3069" name="Underline Tabs" x="82" y="282" width="40" height="65" />
+    <instance id="239:3070" name="Underline Tabs" x="521" y="316" width="37" height="33.000003814697266" />
+    <instance id="239:3071" name="Underline Tabs" x="162" y="282" width="40" height="65" />
+    <instance id="239:3072" name="Underline Tabs" x="598" y="316" width="39" height="33.000003814697266" />
+    <instance id="239:3073" name="Underline Tabs" x="343" y="282" width="40" height="49" />
+    <instance id="239:3074" name="Underline Tabs" x="242" y="272" width="60" height="75" />
+    <instance id="239:3075" name="Underline Tabs" x="677" y="306" width="72" height="51.000003814697266" />
+    <instance id="239:3076" name="Underline Tabs" x="242" y="379" width="60" height="69" />
+    <instance id="239:3077" name="Underline Tabs" x="82" y="389" width="40" height="49" />
+    <instance id="239:3078" name="Underline Tabs" x="521" y="396" width="37" height="17" />
+    <instance id="239:3079" name="Underline Tabs" x="162" y="389" width="40" height="49" />
+    <instance id="239:3080" name="Underline Tabs" x="598" y="396" width="37" height="17" />
+    <instance id="239:3081" name="Underline Tabs" x="783" y="316" width="39" height="33.000003814697266" />
+    <instance id="239:3082" name="Underline Tabs" x="783" y="396" width="37" height="17" />
+    <instance id="239:3083" name="Underline Tabs" x="342" y="389" width="40" height="65" />
+    <instance id="239:3084" name="Underline Tabs" x="678" y="387" width="69" height="49" />
+    <instance id="239:3085" name="Pill Tabs" x="774" y="557" width="310" height="41" />
+    <instance id="239:3086" name="Pill Tabs" x="82" y="557" width="310" height="41" />
+    <instance id="239:3087" name="Pill Tabs" x="428" y="557" width="310" height="41" />
+    <text id="239:3209" name="Underline Tabs" x="64" y="238" width="87" height="14" />
+    <text id="239:3211" name="Pill Tabs" x="64" y="519" width="48" height="14" />
+    <rounded-rectangle id="239:3210" name="Rectangle 28" x="64" y="260" width="781" height="212" />
+    <rounded-rectangle id="239:3212" name="Rectangle 29" x="64" y="541" width="1040" height="83" />
+  </section>
+  <section id="235:1860" name="Toggle" x="-110433" y="-70664" width="1175" height="787">
+    <rounded-rectangle id="235:1861" name="Rectangle 1" x="0" y="0" width="1175" height="201" />
+    <text id="235:1862" name="Toggle" x="56" y="56" width="116" height="48" />
+    <text id="235:1863" name="A toggle allows the user to switch between two mutually exclusive options, such as on/off or true/false, by clicking or tapping a button-like control." x="56" y="120" width="771" height="50" />
+    <instance id="239:3227" name="Toggle with Labels" x="475" y="283" width="452" height="46" />
+    <instance id="239:3228" name="Toggle with Labels" x="239" y="288" width="156" height="32" />
+    <instance id="239:3229" name="Toggle with Labels" x="239" y="344" width="156" height="32" />
+    <instance id="239:3230" name="Toggle with Labels" x="239" y="400" width="156" height="32" />
+    <instance id="239:3231" name="Toggle with Labels" x="239" y="456" width="156" height="32" />
+    <instance id="239:3232" name="Toggle with Labels" x="239" y="512" width="160" height="36" />
+    <instance id="239:3233" name="Toggle with Labels" x="239" y="572" width="160" height="36" />
+    <instance id="239:3234" name="Toggle with Labels" x="475" y="353" width="452" height="46" />
+    <instance id="239:3235" name="Toggle with Labels" x="475" y="423" width="452" height="46" />
+    <instance id="239:3236" name="Toggle with Labels" x="475" y="493" width="452" height="46" />
+    <instance id="239:3237" name="Toggle with Labels" x="475" y="563" width="456" height="46" />
+    <instance id="239:3238" name="Toggle with Labels" x="475" y="633" width="456" height="46" />
+    <instance id="239:3239" name="Toggle" x="107" y="283" width="48" height="32" />
+    <instance id="239:3240" name="Toggle" x="107" y="539" width="52" height="36" />
+    <instance id="239:3241" name="Toggle" x="107" y="411" width="48" height="32" />
+    <instance id="239:3242" name="Toggle" x="107" y="347" width="48" height="32" />
+    <instance id="239:3243" name="Toggle" x="107" y="475" width="48" height="32" />
+    <instance id="239:3244" name="Toggle" x="107" y="607" width="52" height="36" />
+    <text id="239:3380" name="Toggles" x="92" y="248" width="46" height="14" />
+    <text id="239:3381" name="Toggles with Labels" x="212" y="248" width="115" height="14" />
+    <rounded-rectangle id="239:3382" name="Rectangle 28" x="91" y="270" width="82" height="394" />
+    <rounded-rectangle id="239:3383" name="Rectangle 29" x="212" y="270" width="748" height="437" />
+  </section>
+  <section id="235:2968" name="Tooltip" x="-108958" y="-70664" width="1758" height="1011">
+    <rounded-rectangle id="235:2969" name="Rectangle 1" x="0" y="0" width="1758" height="201" />
+    <text id="235:2970" name="Tooltip" x="56" y="56" width="116" height="48" />
+    <text id="235:2971" name="A tooltip displays additional, contextual information about a specific element or control when the user hovers over or clicks on it, often in the form of a small pop-up text box." x="56" y="120" width="771" height="50" />
+    <instance id="239:3384" name="Union" x="56" y="261" width="253" height="121" />
+    <instance id="239:3385" name="Tooltips" x="373" y="270" width="253" height="112" />
+    <instance id="239:3386" name="Tooltips" x="1047" y="278" width="253" height="112" />
+    <instance id="239:3387" name="Tooltips" x="710" y="270" width="253" height="137" />
+    <instance id="239:3388" name="Tooltips" x="1384" y="278" width="253" height="137" />
+    <instance id="239:3389" name="Tooltips" x="373" y="406" width="253" height="112" />
+    <instance id="239:3390" name="Tooltips" x="1047" y="414" width="253" height="112" />
+    <instance id="239:3391" name="Tooltips" x="710" y="434" width="253" height="137" />
+    <instance id="239:3392" name="Tooltips" x="1384" y="442" width="253" height="137" />
+    <instance id="239:3393" name="Tooltips" x="373" y="542" width="253" height="112" />
+    <instance id="239:3394" name="Tooltips" x="1047" y="550" width="253" height="112" />
+    <instance id="239:3395" name="Tooltips" x="710" y="598" width="253" height="139" />
+    <instance id="239:3396" name="Tooltips" x="1384" y="606" width="253" height="139" />
+    <instance id="239:3397" name="Tooltips" x="369" y="678" width="254" height="112" />
+    <instance id="239:3398" name="Tooltips" x="1043" y="686" width="254" height="112" />
+    <instance id="239:3399" name="Tooltips" x="706" y="764" width="254" height="139" />
+    <instance id="239:3400" name="Tooltips" x="1380" y="772" width="254" height="139" />
+  </section>
+  <section id="235:2115" name="Tiles" x="-106900" y="-70664" width="1429" height="787">
+    <rounded-rectangle id="235:2116" name="Rectangle 1" x="0" y="0" width="1429" height="201" />
+    <text id="235:2117" name="Tiles" x="56" y="56" width="81" height="48" />
+    <text id="235:2118" name="A tile represents a single, rectangular item in a grid or matrix, often used to display related information, such as images, icons, and text, in a compact and visually appealing format." x="56" y="120" width="771" height="50" />
+    <instance id="239:3555" name="Sleep Card" x="61" y="479" width="207" height="143" />
+    <instance id="239:3556" name="Property Type" x="61" y="258" width="166" height="123" />
+    <instance id="239:3557" name="Property Type" x="267" y="258" width="166" height="123" />
+    <instance id="239:3558" name="Property Type" x="674" y="255" width="172" height="129" />
+    <instance id="239:3559" name="Property Type" x="886" y="258" width="166" height="123" />
+    <instance id="239:3560" name="Property Type" x="473" y="261" width="161" height="119" />
+    <text id="239:3627" name="Sleep Areas" x="299" y="469" width="116" height="14" />
+    <text id="239:3738" name="Property Type" x="1088" y="255" width="116" height="14" />
+    <rounded-rectangle id="239:3628" name="Rectangle 28" x="300" y="491" width="221" height="67" />
+    <rounded-rectangle id="239:3739" name="Rectangle 29" x="1089" y="277" width="221" height="67" />
+    <instance id="239:3629" name="Sleep Areas" x="317" y="511" width="24" height="24" />
+    <instance id="239:3630" name="Sleep Areas" x="357" y="511" width="24" height="24" />
+    <instance id="239:3631" name="Sleep Areas" x="397" y="511" width="24" height="24" />
+    <instance id="239:3632" name="Sleep Areas" x="437" y="511" width="24" height="24" />
+    <instance id="239:3633" name="Sleep Areas" x="477" y="511" width="24" height="24" />
+    <instance id="239:3687" name="Property Type" x="1112" y="293" width="32" height="32" />
+    <instance id="239:3688" name="Property Type" x="1160" y="293" width="32" height="32" />
+    <instance id="239:3689" name="Property Type" x="1208" y="293" width="32" height="32" />
+    <instance id="239:3690" name="Property Type" x="1256" y="293" width="32" height="32" />
+  </section>
+  <section id="233:1944" name="Drop Down" x="-115573" y="-69058" width="3365" height="874">
+    <rounded-rectangle id="233:1945" name="Rectangle 1" x="0" y="0" width="3365" height="201" />
+    <text id="233:1946" name="Drop Down" x="56" y="56" width="194" height="48" />
+    <text id="233:1947" name="A dropdown displays a list of options as a menu when clicked, allowing the user to choose one option from a list." x="56" y="120" width="771" height="50" />
+    <instance id="238:3327" name="Drop Down" x="150" y="317" width="520" height="51" />
+    <instance id="238:3328" name="Drop Down" x="150" y="597" width="520" height="61" />
+    <instance id="238:3329" name="Drop Down" x="750" y="597" width="520" height="61" />
+    <instance id="238:3330" name="Drop Down" x="1350" y="597" width="520" height="61" />
+    <instance id="238:3331" name="Drop Down" x="750" y="317" width="520" height="51" />
+    <instance id="238:3332" name="Drop Down" x="1350" y="317" width="520" height="51" />
+    <instance id="238:3333" name="Drop Down" x="150" y="448" width="520" height="69" />
+    <instance id="238:3334" name="Drop Down" x="750" y="448" width="520" height="69" />
+    <instance id="238:3335" name="Drop Down" x="1350" y="448" width="520" height="69" />
+    <instance id="238:3336" name="Drop Down" x="1958" y="448" width="520" height="51" />
+    <instance id="238:3337" name="Drop Down" x="1958" y="602" width="520" height="51" />
+    <instance id="238:3338" name="Drop Down" x="1954" y="315" width="520" height="51" />
+    <instance id="238:3339" name="Menu / Open" x="2695" y="287" width="520" height="183" />
+    <instance id="238:3340" name="Drop down / Open" x="2695" y="534" width="243" height="254" />
+    <text id="238:3469" name="Drop Down" x="118" y="259" width="65" height="14" />
+    <rounded-rectangle id="238:3470" name="Rectangle 26" x="118" y="281" width="2396" height="414" />
+  </section>
+  <section id="234:1624" name="Inputs" x="-116760" y="-75675" width="7162" height="1850">
+    <rounded-rectangle id="234:1625" name="Rectangle 1" x="0" y="0" width="7162" height="201" />
+    <text id="234:1626" name="Inputs" x="56" y="56" width="108" height="48" />
+    <text id="234:1627" name="An input allows users to enter or select data, such as text, numbers, or options." x="56" y="120" width="771" height="25" />
+    <text id="239:2498" name="State= Default" x="148" y="487" width="118" height="19" />
+    <text id="239:2499" name="State= Hover" x="148" y="723" width="99" height="19" />
+    <text id="239:2500" name="State= Focus" x="148" y="1130" width="100" height="19" />
+    <text id="239:2501" name="State= Filled" x="148" y="925" width="95" height="19" />
+    <text id="239:2502" name="Status=Default, Label=on, Helper Text=on, Icon=on" x="4996" y="373" width="387" height="19" />
+    <text id="239:2503" name="Status=Default, Label=on, Helper Text=on, Icon=off" x="3668" y="373" width="389" height="19" />
+    <text id="239:2504" name="Status=Error, Label=on, Helper text=on, Icon=off" x="6324" y="373" width="368" height="19" />
+    <text id="239:2505" name="Status=Default, Label=on, Helper Text=off, Icon=on" x="4332" y="373" width="388" height="19" />
+    <text id="239:2506" name="Status=Default, Label=on, Helper Text=off, Icon=off" x="3004" y="373" width="390" height="19" />
+    <text id="239:2507" name="Status=Default, Label=off, Helper Text=on, Icon=on" x="2340" y="373" width="388" height="19" />
+    <text id="239:2508" name="Status=Default, Label=off, Helper Text=on, Icon=off" x="1012" y="373" width="390" height="19" />
+    <text id="239:2509" name="Status=Default, Label=off, Helper Text=off, Icon=on" x="1676" y="373" width="390" height="19" />
+    <text id="239:2510" name="Status=Default, Label=off, Helper Text=off, Icon=off" x="346" y="377" width="392" height="19" />
+    <text id="239:2511" name="Status=Error, Label=on, Helper text=on, Icon=on" x="5660" y="373" width="366" height="19" />
+    <instance id="239:2512" name="Inputs" x="5660" y="904" width="520" height="92" />
+    <instance id="239:2513" name="Inputs" x="5660" y="1103" width="520" height="90" />
+    <instance id="239:2514" name="Inputs" x="6324" y="1103" width="520" height="90" />
+    <instance id="239:2515" name="Inputs" x="6324" y="904" width="520" height="92" />
+    <instance id="239:2516" name="Inputs" x="3004" y="1112" width="522" height="61" />
+    <instance id="239:2517" name="Inputs" x="3668" y="1112" width="522" height="92" />
+    <instance id="239:2518" name="Inputs" x="4332" y="1112" width="522" height="61" />
+    <instance id="239:2519" name="Inputs" x="2340" y="1112" width="522" height="84" />
+    <instance id="239:2520" name="Inputs" x="4996" y="1112" width="522" height="92" />
+    <instance id="239:2521" name="Inputs" x="346" y="1112" width="522" height="53" />
+    <instance id="239:2522" name="Inputs" x="1012" y="1112" width="522" height="84" />
+    <instance id="239:2523" name="Inputs" x="1676" y="1112" width="522" height="53" />
+    <instance id="239:2524" name="Inputs" x="346" y="904" width="522" height="53" />
+    <instance id="239:2525" name="Inputs" x="1012" y="904" width="522" height="84" />
+    <instance id="239:2526" name="Inputs" x="1676" y="904" width="522" height="53" />
+    <instance id="239:2527" name="Inputs" x="2340" y="904" width="522" height="84" />
+    <instance id="239:2528" name="Inputs" x="4996" y="904" width="522" height="102" />
+    <instance id="239:2529" name="Inputs" x="4332" y="904" width="522" height="71" />
+    <instance id="239:2530" name="Inputs" x="3004" y="900" width="522" height="61" />
+    <instance id="239:2531" name="Inputs" x="3668" y="900" width="522" height="92" />
+    <instance id="239:2532" name="Inputs" x="4996" y="470" width="520" height="92" />
+    <instance id="239:2533" name="Inputs" x="4996" y="706" width="520" height="92" />
+    <instance id="239:2534" name="Inputs" x="4332" y="470" width="520" height="61" />
+    <instance id="239:2535" name="Inputs" x="4332" y="706" width="520" height="61" />
+    <instance id="239:2536" name="Inputs" x="3004" y="470" width="520" height="61" />
+    <instance id="239:2537" name="Inputs" x="3004" y="706" width="520" height="61" />
+    <instance id="239:2538" name="Inputs" x="3668" y="470" width="520" height="92" />
+    <instance id="239:2539" name="Inputs" x="3668" y="706" width="520" height="92" />
+    <instance id="239:2540" name="Inputs" x="2340" y="470" width="520" height="82" />
+    <instance id="239:2541" name="Inputs" x="2340" y="706" width="520" height="82" />
+    <instance id="239:2542" name="Inputs" x="1676" y="470" width="520" height="51" />
+    <instance id="239:2543" name="Inputs" x="1676" y="706" width="520" height="51" />
+    <instance id="239:2544" name="Inputs" x="346" y="470" width="520" height="51" />
+    <instance id="239:2545" name="Inputs" x="346" y="706" width="520" height="51" />
+    <instance id="239:2546" name="Inputs" x="1012" y="470" width="520" height="82" />
+    <instance id="239:2547" name="Inputs" x="1012" y="706" width="520" height="82" />
+    <instance id="239:2548" name="Inputs" x="5660" y="700" width="520" height="90" />
+    <instance id="239:2549" name="Inputs" x="5660" y="462" width="520" height="90" />
+    <instance id="239:2550" name="Inputs" x="6324" y="462" width="520" height="90" />
+    <instance id="239:2551" name="Inputs" x="6324" y="695" width="520" height="90" />
+    <instance id="239:2552" name="Textarea" x="152" y="1416" width="661" height="171" />
+  </section>
+</canvas>
+IMPORTANT: After you call this tool, you MUST call get_design_context if trying to implement the design, since this tool only returns metadata. If you do not call get_design_context, the agent will not be able to implement the design.
+IMPORTANT: Inform the user that

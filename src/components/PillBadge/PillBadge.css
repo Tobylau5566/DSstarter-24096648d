@@ -1,0 +1,32 @@
+/* PillBadge — fully rounded, soft pastel tones */
+.soft-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 14px;
+  border-radius: 9999px;
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+/* ── Tones ── */
+.soft-pill--sage     { background: #E4F2EC; color: #3D7A5E; }
+.soft-pill--peach    { background: #FDE8DA; color: #8B5E3C; }
+.soft-pill--blue     { background: #DCE8F5; color: #3A5A8C; }
+.soft-pill--lavender { background: #E8E0F5; color: #5E4A7A; }
+.soft-pill--coral    { background: #F5D5C8; color: #7A4A3E; }
+.soft-pill--neutral  { background: #F0F0F0; color: #6B6B6B; }
+
+/* ── Dot indicator ── */
+.soft-pill--dot { padding-left: 10px; }
+
+.soft-pill__dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+  flex-shrink: 0;
+}
